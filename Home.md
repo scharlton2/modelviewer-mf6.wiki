@@ -2,9 +2,9 @@ Welcome to the modelviewer-mf6 wiki!
 
 2022-04-20
 
-* Installer
+* Installer SKIP
 
-* Update VTK
+* Update VTK     #1
 
     * Current vtk-6.3.0
     * Latest vtk-9.1.0
@@ -14,10 +14,10 @@ Welcome to the modelviewer-mf6 wiki!
     * Current VS2019
     * Latest VS2022
 
-* Convert to Qt
+* Convert to Qt   #2
 
 * Fix bugs
-    * CSUB 
+    * CSUB    #0
         * [#20](https://github.com/MODFLOW-USGS/modelviewer-mf6/issues/20) [#31](https://github.com/MODFLOW-USGS/modelviewer-mf6/pull/31)
 
 head file -> binary file (concentration file) prudic2004 
