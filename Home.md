@@ -1,0 +1,22 @@
+Welcome to the modelviewer-mf6 wiki!
+
+2022-04-20
+
+* Installer
+
+* Update VTK
+
+    * Current vtk-6.3.0
+    * Latest vtk-9.1.0
+
+* Update Visual Studio
+
+    * Current VS2019
+    * Latest VS2022
+
+* Convert to Qt
+
+* Fix bugs
+    * CSUB 
+        * [#20](https://github.com/MODFLOW-USGS/modelviewer-mf6/issues/20) [#31](https://github.com/MODFLOW-USGS/modelviewer-mf6/pull/31)
+
