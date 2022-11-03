@@ -27,6 +27,14 @@ lgr two flow models
 modpath 
 
 
+2022-11-03
+
+Radio-buttons
+
+QAbstractButton::clicked(bool checked = false)   pressed() and released()        user action or click()/animateClick is called NOT setChecked
+QAbstractButton::pressed()                       left-mouse-button-down
+QAbstractButton::released()                      left-mouse-button-up
+QAbstractButton::toggled(bool checked)           changed state                   user action or (called click() or setChecked())
 
 
 
